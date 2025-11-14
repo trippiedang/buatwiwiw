@@ -1,0 +1,57 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    /* Latar belakang gelap seperti gambar */
+    background-color: #1a0101; 
+    overflow: hidden; /* Mencegah scroll */
+    font-family: Arial, sans-serif;
+    position: relative;
+}
+
+#heart-container {
+    width: 600px;
+    height: 600px;
+    position: relative;
+    transform: scale(0.8); /* Sesuaikan ukuran keseluruhan */
+    /* Efek fokus dan warna merah pada area hati */
+    box-shadow: 0 0 100px rgba(255, 0, 0, 0.5); 
+    border-radius: 50%; /* Untuk efek 'glow' di tengah */
+}
+
+/* Style untuk setiap elemen teks 'wiwiw' */
+.heart-text {
+    position: absolute;
+    color: #ff3333; /* Warna teks merah */
+    font-size: 16px;
+    font-weight: bold;
+    opacity: 0.9;
+    /* Animasi kecil opsional */
+    transition: transform 0.1s ease-out;
+}
+
+/* Style untuk teks besar di tengah */
+#center-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 50px; 
+    color: #ff7f7f; 
+    opacity: 1;
+    text-shadow: 0 0 10px #ff0000; /* Efek glow pada teks tengah */
+    z-index: 10;
+}
+
+/* Cursor seperti pada gambar, opsional */
+#cursor {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="white" d="M3.293 3.293l17.414 17.414-1.414 1.414L1.879 4.707 3.293 3.293z"/><path fill="white" d="M12.707 19.414l-1.414 1.414L22.121 11 20.707 9.586l-7.914 7.914 2.828 2.828z"/></svg>') no-repeat center center;
+    background-size: contain;
+    pointer-events: none;
+    z-index: 999;
+}
